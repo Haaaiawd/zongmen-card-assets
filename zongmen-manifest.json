@@ -1,6 +1,367 @@
 {
-  "asset_version": 2026121101,
-  "generated_at": "2026-12-11T13:16:11+08:00",
-  "items": {},
+  "asset_version": 2026121102,
+  "generated_at": "2026-12-11T14:54:50+08:00",
+  "items": {
+    "01_命名角色/傅怀宁.webp": {
+      "bytes": 47306,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Ebx-Qra_YJ2WE2g-dntn0om-5ywIPzjRlk3vrfZzLLz_hsedQAPxcBtkaa_DJFmwWv5XlWbjgw",
+      "width": 384
+    },
+    "01_命名角色/叶照影.webp": {
+      "bytes": 52484,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=h2l0ByE4CTFV1gTrnWTS-QK5W_AJ97AEJOOQBWBo7aGgaDCeRWNnhuGW0TLuOvFXLuvAY4o1rg",
+      "width": 384
+    },
+    "01_命名角色/季无算.webp": {
+      "bytes": 39032,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=hmdu1I3lP0h_D55rg-Z-nUpHTZIBuminG-dKikOvxMCxLRJX9y5wVDy2uJdVfaoEVnNSGAj3Bw",
+      "width": 384
+    },
+    "01_命名角色/宋知晚.webp": {
+      "bytes": 38110,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=IGpTrWWwq02dGj34ubs0zYRlgu98vSPj9eXk2N0c7s7sFmeSG3pl3-hh_z9ey3DSIRVpL5Q9bQ",
+      "width": 384
+    },
+    "01_命名角色/崔巡视.webp": {
+      "bytes": 44330,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=a7FDZNBOc8Fh1A48WU-f_dux8Fea2beuLF-H0w-NyiazxCqFutk-5XRFgSa-VjUoEnQCtN9r3w",
+      "width": 384
+    },
+    "01_命名角色/掌门_女.webp": {
+      "bytes": 56030,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=m-5Q4agg38KgQMfVZdfLw40ij7RV8Nq3JTq7HgGrKx7BnHIsCG6z6qjnmwjPU_632M9o76L9yA",
+      "width": 384
+    },
+    "01_命名角色/掌门_男.webp": {
+      "bytes": 64436,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=f5CcblTW99g5cgiBwRFYBfWc9bslB1rHyCw3rz80KODXg1BWNxbsrw3FEiTcwZlRPeE9Cl0BQw",
+      "width": 384
+    },
+    "01_命名角色/李玄度.webp": {
+      "bytes": 39852,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=iblGq9kgNZL89DCQGnQtVMxgY1XSrijBVwJhNMRb_noMKjdiTE4YWdMf0OS-4MqaD494dR1yvA",
+      "width": 384
+    },
+    "01_命名角色/林小满.webp": {
+      "bytes": 40130,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=v3c7bdKDZs9F-HSPK2mDe0llD0vhgs1y9XtCQAkorCm_GfdYre5yEO_7DPjheG5_pdqkR0U_sg",
+      "width": 384
+    },
+    "01_命名角色/桑晚禾.webp": {
+      "bytes": 43274,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=sg9rznVeHQLS2obiM4H9VLrZc8XVedpRvxDjn7yYYhbz7fdZl5348aNGh4AGW_N7ArqoOlwL2A",
+      "width": 384
+    },
+    "01_命名角色/清源真人.webp": {
+      "bytes": 59628,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=-Cgarj7l7oXh-gMWR1M6U_CDJPbHKziwTFDWvkJ3v2uKoegmef884lNkyIbSy8Uz_qwzV2dn8A",
+      "width": 384
+    },
+    "01_命名角色/祝不燃.webp": {
+      "bytes": 40342,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=4IgcyvWLmGiKcL9V5BDvYaxfOOLNunCZ7ibVmy2PlgACuIV6K6jPCo-sZ3p3UaHLG1DYOFcO4g",
+      "width": 384
+    },
+    "01_命名角色/聂清规.webp": {
+      "bytes": 35244,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=kQHgmv7owy1aktKpJ_rNali_9-3KXtAP_9Dy5PIZMID62nSYckDsA441nf5dqhgHoOjTIsNlJA",
+      "width": 384
+    },
+    "01_命名角色/裴世充.webp": {
+      "bytes": 43106,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=VH8B3pZNifgU0V_6Celvgt8fFiqnV48Sryd6BHZ8QKXWjkqcifW1u9SWMmx1x1vTwCjsNU-t4Q",
+      "width": 384
+    },
+    "01_命名角色/许三愿.webp": {
+      "bytes": 43086,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=N8KCVJiE-KaAMwXx8zIN3FaYKpyhkgHjZuWh5PLSDCgTF9YPUfKbWDXl0CI_ihTDtVv7nDkdvQ",
+      "width": 384
+    },
+    "01_命名角色/谢听簿.webp": {
+      "bytes": 53742,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Dk5wGhaeHVdi2Pp_0hkBIep29ADZrdZ5sZhZdcqZXLfElg3bw_uOVmJCC21MS4j0z22-Re4KbA",
+      "width": 384
+    },
+    "01_命名角色/陆守真.webp": {
+      "bytes": 53032,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=xFoE3mAbSZI4VG9I10b6WvXvQNE0XieZ-pqJYWzhl3pUrDLqsvE8udsz_kXHpU7wse-MWf0_ew",
+      "width": 384
+    },
+    "01_命名角色/顾长青.webp": {
+      "bytes": 43262,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=mQP6OpLKSvboMxfE-NN9STqpRdwW4LEUBbkzRiDiP1b9SQut_ZCn-GJ0m0whEKnaTby7cg5Akw",
+      "width": 384
+    },
+    "02_弟子候补/01_泪痣_男药修.webp": {
+      "bytes": 36700,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=VbipX_MS32BUfbLJ512VFe-NGkKEbzu4ZbKD9OeKEF87NiAqgSgK6wnOxf4E5Ip0-kB6sWu66Q",
+      "width": 384
+    },
+    "02_弟子候补/02_泪痣_女织修.webp": {
+      "bytes": 36420,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=khiaaSCDBWY-nAEY4pwPS9XZR2jpifC08mzbtWhgEhU1sJPHdeeguVzsc8srnusxh8Kqcizx8g",
+      "width": 384
+    },
+    "02_弟子候补/03_霜发_男符修.webp": {
+      "bytes": 47824,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=dr1pkJQ147PuvHPLXXYgv95ECvYXRcnpCFwcXa4Di2F75UuQSjV7RZhW6I99KovUu1o_Vbz8kA",
+      "width": 384
+    },
+    "02_弟子候补/04_霜发_女师姐.webp": {
+      "bytes": 42412,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=pJIGL5etuKnofHW_YxPLyprhee1OdFO7lTd2OndarTYw-u1jms0GKh1mWOMEkjegute8HjAtYw",
+      "width": 384
+    },
+    "02_弟子候补/05_战痕_男刀修.webp": {
+      "bytes": 45104,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=dvnGxsmk3HJC5CkRpIOKaER9Nw9d7_s1TW1Zld9S9MZb6NLLhJ4Ry9_dAnWrZESkv_mbef0Jgg",
+      "width": 384
+    },
+    "02_弟子候补/06_战痕_女剑修.webp": {
+      "bytes": 44324,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=PCUyuEF0ia_Pr7BvAPRHR8yLUrITprTJxS7JEawEtXHk0RdHZl-WwwQfyxByyYwfy9vAP-oZjA",
+      "width": 384
+    },
+    "02_弟子候补/07_猫瞳_男夜行.webp": {
+      "bytes": 41724,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=H8NRzd7W5s-eLA8kzarsB-lzBIZmD0jfdM9VjuRLd4DrtTRQtcyvB8Wv2Xidn83QDluMa6tpHg",
+      "width": 384
+    },
+    "02_弟子候补/08_猫瞳_女夜行.webp": {
+      "bytes": 42240,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=8hFr3QLqLgsQrDyDezMuMft7K3ww3QBBJxTDjE1V25kHaRpDUvMu7ZQydak2b3I1f1YG4YIqyQ",
+      "width": 384
+    },
+    "02_弟子候补/09_雀斑_男田修.webp": {
+      "bytes": 38972,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=czY2EdMQ_o3h8XFtrbAGIXFPYmNMrX32G_9yeECWzL-M7slFAU20Z4TL-MfBfiXxW3STQYQwog",
+      "width": 384
+    },
+    "02_弟子候补/10_雀斑_女田修.webp": {
+      "bytes": 46102,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=IunJz-bl5_xZbkwi8Vkp_35QcC62d5_phG5W6Pa-PeBOmfoonEjPRA9g454GXxH28WHQLR-cGA",
+      "width": 384
+    },
+    "02_弟子候补/11_酒窝_男账修.webp": {
+      "bytes": 36254,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=ZICCKodD5fFFjqk-rSCU1ZTN3oXRhC0Y0vQjw_iKMczkMvST7drO2cXYdjzzhaCeDZM0MRymkw",
+      "width": 384
+    },
+    "02_弟子候补/12_酒窝_女算子.webp": {
+      "bytes": 43546,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=VT_JVGu7NQ0bv61R3rUM2XYOQF6knKkpXvzdiAR_JFfWAxIJoBGDgdn4754ZHqMbX3kJHJ2sLQ",
+      "width": 384
+    },
+    "02_弟子候补/13_凤眸_女.webp": {
+      "bytes": 39114,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=tTSy-dUfBI1JwbGuwK9G8rp8padlOcAR8jQ7W4Bea1ieNrxfdJhRE1D5G1PbsGPmvi93bqcipQ",
+      "width": 384
+    },
+    "02_弟子候补/14_鹿眼_女.webp": {
+      "bytes": 38674,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=iYILRwrfNnaThzlMyONcRA7e6mW_YOA6lE3Nt3wi_UiFDOIu442jP7QekUdrhCbmaduCs1RW8w",
+      "width": 384
+    },
+    "02_弟子候补/15_短鬓_女.webp": {
+      "bytes": 25570,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=_jiVq2yV_JOY6jTOvzCp4vxtSBlBY-EbDMgAJ8ox7_qPR1dtnYsnr2XyFT5Gh1jBwIUJ1MFmbw",
+      "width": 384
+    },
+    "02_弟子候补/16_烟眉_女.webp": {
+      "bytes": 35990,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=iKPwAxOT2XizWiwaFekGAWnb-SW7szr2cZnF8Vuhhb3edfFOZ8Dswleax18L2ctKdoJAIOF61Q",
+      "width": 384
+    },
+    "02_弟子候补/17_蜜肤_女.webp": {
+      "bytes": 36388,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=uVXX62UhEp69oN9OchYevYRAdisnaczS5FtE6SmTaE_jCmFmoz_5JMqn3iTje8eqxJ5Kx3xrMw",
+      "width": 384
+    },
+    "02_弟子候补/18_三白眼_女.webp": {
+      "bytes": 41508,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=DRLH6-rcuEYuLva_7BPKPs2c-t7eJ6W5yGROg48Rvlcjb288H11Fp4R6Dh5HZXG_VedKRgu2Bg",
+      "width": 384
+    },
+    "02_弟子候补/19_粗辫_女.webp": {
+      "bytes": 35802,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=pMeX9nBynFow9uj8o7oIXVD47g7pLRCsJdvPk3xpqRIpgsVm8J6Wp515UZS7ladQHMipVSxsoA",
+      "width": 384
+    },
+    "02_弟子候补/20_平眉_女.webp": {
+      "bytes": 28996,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=KiW-rGlcGgoRardl_xskt1vM_Uw2MRepU-uhzSh8eUT6-_BJpFBz2UeDuOlzKyF9q0rJqQ12Og",
+      "width": 384
+    },
+    "02_弟子候补/21_银镯_女.webp": {
+      "bytes": 39184,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=7UnxFldgm8SrMGivszwHJTeYWh9F5EFIqLc2Y50DJnI6UoXPohkX_w8vNHJ-nXjOCcEay96gcw",
+      "width": 384
+    },
+    "02_弟子候补/22_卷发_男.webp": {
+      "bytes": 32634,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=v5g1Lux6egzuE6YvvjIpoNNEu9_faAYsRcPPLJlUDy9KaH0_LEy618BXty-DrkX8Wkl78DZJEQ",
+      "width": 384
+    },
+    "02_弟子候补/23_方颌_男.webp": {
+      "bytes": 40112,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Hb2tSOIR6boC7YkZVbY74mszGpv8sZLEYMkXjnDcPWaICDSZwH6wicVtzlR_KCG306Slf8yLQg",
+      "width": 384
+    },
+    "02_弟子候补/24_小辫_男.webp": {
+      "bytes": 38710,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=eoWr8fhQiRoa6brz6UK6Ze9kB6t8VqdCHTs8So7__D2w9LSXuEe9fGe0JZKnt4-YflBv0vFyRw",
+      "width": 384
+    },
+    "05_亲密立绘/02_泪痣_女织修__n1.webp": {
+      "bytes": 31466,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=r_AkmnhzceYNBv84zb0JTe5ZZPvbbGCATY1q3QCCVrERxncmxAM8dxXs3BCotYhcQj8jLfiScg",
+      "width": 384
+    },
+    "05_亲密立绘/04_霜发_女师姐__n1.webp": {
+      "bytes": 36976,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=xdWldkWaU6yp1oZ2FeUaPbVZPue_lidgihvQnIZP7jXxXuRhOaoWY4QjGJ44QafHiHFqxpzdVg",
+      "width": 384
+    },
+    "05_亲密立绘/06_战痕_女剑修__n1.webp": {
+      "bytes": 36982,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=gYmM1hn7PZ8LdAodIb9hM0HgYAZKR-_PbSB6HEyYIZpEcL3ghydIS3neei52mQAuPibHaTLLpw",
+      "width": 384
+    },
+    "05_亲密立绘/08_猫瞳_女夜行__n1.webp": {
+      "bytes": 36888,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Bx21_Vx1RjrcVC0fPW3NrlSEPOQMaHOi-mBoYPddCxErypoQ7RLPqFsDlvgftGgsnm0GT4lIXQ",
+      "width": 384
+    },
+    "05_亲密立绘/10_雀斑_女田修__n1.webp": {
+      "bytes": 33236,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=AO7QS5gYkTo8sH7_xLdfwmfAFFqxjYkLuSQAD0aETODii4A8PX9AL3VeempkdnlB4SKC71v8aA",
+      "width": 384
+    },
+    "05_亲密立绘/12_酒窝_女算子__n1.webp": {
+      "bytes": 36442,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Zp6RgeluleoMQhJo4yqYaUqz8ZWARuFa6c07x1LFZwdeVqaFEfqH0huvI6mCUSY9NwvSgKLwqA",
+      "width": 384
+    },
+    "05_亲密立绘/13_凤眸_女__n1.webp": {
+      "bytes": 40000,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=aNsT8FEAhQDMaB8dvLjIxE_CSFWy3aDr_HkjJkeE4tj7qB6LpwClFaP8vFRkUMShnsVCST64BA",
+      "width": 384
+    },
+    "05_亲密立绘/14_鹿眼_女__n1.webp": {
+      "bytes": 37492,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Rl4JYdieBlT-wzGucx6V-L3QDsTr52K_inrSjQWsULuCw9ICK-h4EISR8zqCjDFHAfmTr1dlGg",
+      "width": 384
+    },
+    "05_亲密立绘/15_短鬓_女__n1.webp": {
+      "bytes": 32178,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=TenMoFjWzlCvrDNIgDfsZp2vy6J7oPELJbVzw_t3DQrSoQturawwcgP7HMIyRvz_KSTrombEeQ",
+      "width": 384
+    },
+    "05_亲密立绘/16_烟眉_女__n1.webp": {
+      "bytes": 37056,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=jp04sDP_GdJex0MK8nE1P7Dq07fKmG2rKlGfM8AjuxcD0Edjvy_1zgol-BZ9W_r8I1RK-UfQ9w",
+      "width": 384
+    },
+    "05_亲密立绘/17_蜜肤_女__n1.webp": {
+      "bytes": 42728,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=QxJjk_O0o4tvTKP50jA4VBaer7DaX1DirsgQJqNmLYvIyzI1V4xtOAezNsxJSxAbKa6yujiDmA",
+      "width": 384
+    },
+    "05_亲密立绘/18_三白眼_女__n1.webp": {
+      "bytes": 35094,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=UpMSYaOGaW2j0otyaK1474fjBP1Iz_Br7M8kyAQmG9J_qtc4tJbAVX4oXCV6fmRTKW9LxyyOaw",
+      "width": 384
+    },
+    "05_亲密立绘/19_粗辫_女__n1.webp": {
+      "bytes": 32104,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Qz6tu4uvamGSsRBX4vrzKeZ0szT5xy8_gF3xXl5NTkhRswE_pzSkHrm-ypRG3LIJrrR7NKcvSw",
+      "width": 384
+    },
+    "05_亲密立绘/20_平眉_女__n1.webp": {
+      "bytes": 32600,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=wIu4Ov57Y6LQ_myGU1-zPQkLPnUHK4i92AXeJj9rVievSUEsNJI6byeoCY7RbEG69Mrhsk5RYA",
+      "width": 384
+    },
+    "05_亲密立绘/21_银镯_女__n1.webp": {
+      "bytes": 35994,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=jASfGNWcDk3b6-qKFmaq-Xnl-RI_aSCAZty3Gqf5Bnq1oxhK-b6ILvw7BCAVjtUtIlvPW-kEng",
+      "width": 384
+    },
+    "05_亲密立绘/叶照影__n1.webp": {
+      "bytes": 41574,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=jeIW4_aOSjdkvSzALI6wF9pnXlyaxVeghr5SxtpRiG1ZoxtdbUc08Gfie_Bt1WrPoQJDJwsIAQ",
+      "width": 384
+    },
+    "05_亲密立绘/林小满__n1.webp": {
+      "bytes": 37378,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=Fg-Zjzo0mhRmEc2c1Y_42I5S1YIOVJ-KT8HkeEEzWixPXEWKxBKmuT_rcbx_b8mtC3okyPZDOw",
+      "width": 384
+    },
+    "05_亲密立绘/桑晚禾__n1.webp": {
+      "bytes": 31192,
+      "height": 576,
+      "url": "https://img.byhaa.cc/app/hide.php?key=hksmNfAk5wnuGJpuGZi49b5TzYdFDzwxNnLJscxvBiGpkRm2bGbWBeiKm1sNsyM6uFweCDmY5w",
+      "width": 384
+    }
+  },
   "schema": "zongmen-assets/v1"
 }
